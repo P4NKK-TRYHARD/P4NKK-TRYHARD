@@ -62,7 +62,7 @@
 ### 📊 Stats
 
 <p>
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=P4NKK-TRYHARD&show_icons=true&hide_border=true&count_private=true&bg_color=0c0a14&title_color=c4b5fd&icon_color=e879f9&text_color=ddd6fe&ring_color=a78bfa" alt="GitHub stats">
+<img height="165" src="./stats.svg" alt="GitHub stats">
 <img height="165" src="https://streak-stats.demolab.com?user=P4NKK-TRYHARD&hide_border=true&background=0c0a14&ring=a78bfa&fire=e879f9&currStrNum=f5f3ff&sideNums=f5f3ff&currStrLabel=c4b5fd&sideLabels=c4b5fd&dates=8b5cf6&stroke=2e1065" alt="Contribution streak">
 </p>
 
